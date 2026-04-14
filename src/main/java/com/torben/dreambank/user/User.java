@@ -41,4 +41,8 @@ public class User {
 
     private String employmentStatus;
     private BigDecimal annualIncome;
+
+    public String getFullName() {
+        return this.firstName + " " + this.lastName;
+    }
 }
